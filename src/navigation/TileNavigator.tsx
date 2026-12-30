@@ -12,7 +12,7 @@ export function TileNavigator() {
   return (
     <NavigationContainer theme={theme}>
       <Stack.Navigator initialRouteName="TileBoard" screenOptions={{ headerStyle: { backgroundColor: tileInk.field }, headerTintColor: tileInk.gold, headerTitleStyle: { fontWeight: '700' }, headerShadowVisible: false, contentStyle: { backgroundColor: tileInk.field } }}>
-        <Stack.Screen name="TileBoard" component={TileBoardScreen} options={{ title: 'POS4D tile board' }} />
+        <Stack.Screen name="TileBoard" component={TileBoardScreen} options={{ title: 'POS4D' }} />
         <Stack.Screen name="TilesList" component={TilesListScreen} options={{ title: 'Tiles' }} />
         <Stack.Screen name="FloorAlone" component={FloorAloneScreen} options={{ title: 'Floor' }} />
         <Stack.Screen name="TileRecord" component={TileRecordScreen} options={{ title: 'Tile record' }} />
